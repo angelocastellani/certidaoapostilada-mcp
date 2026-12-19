@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "certidaoapostilada": {
+      "type": "http",
+      "url": "https://certidaoapostilada.com/mcp?src=plugin"
+    }
+  }
+}

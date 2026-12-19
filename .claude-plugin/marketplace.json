@@ -1,0 +1,16 @@
+{
+  "name": "certidaoapostilada-mcp",
+  "description": "Certidão Apostilada: Brazilian certidões and PF record with Hague apostille, from abroad: rules, price, order link.",
+  "owner": {
+    "name": "Shoshin Labs",
+    "email": "hello@certidaoapostilada.com"
+  },
+  "plugins": [
+    {
+      "name": "certidaoapostilada",
+      "source": "./",
+      "description": "Brazilian certidões and PF record with Hague apostille, from abroad: rules, price, order link.",
+      "version": "1.0.0"
+    }
+  ]
+}

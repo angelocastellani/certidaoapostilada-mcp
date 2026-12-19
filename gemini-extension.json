@@ -1,0 +1,11 @@
+{
+  "name": "certidaoapostilada",
+  "version": "1.0.0",
+  "description": "Brazilian certidões and PF record with Hague apostille, from abroad: rules, price, order link.",
+  "contextFileName": "GEMINI.md",
+  "mcpServers": {
+    "certidaoapostilada": {
+      "httpUrl": "https://certidaoapostilada.com/mcp?src=gemini"
+    }
+  }
+}

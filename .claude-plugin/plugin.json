@@ -1,0 +1,19 @@
+{
+  "name": "certidaoapostilada",
+  "version": "1.0.0",
+  "description": "Brazilian certidões and PF record with Hague apostille, from abroad: rules, price, order link.",
+  "author": {
+    "name": "Shoshin Labs",
+    "email": "hello@certidaoapostilada.com"
+  },
+  "homepage": "https://certidaoapostilada.com/agents",
+  "privacyPolicyUrl": "https://certidaoapostilada.com/privacy",
+  "icon": ".claude-plugin/icon.png",
+  "repository": "https://github.com/angelocastellani/certidaoapostilada-mcp",
+  "license": "MIT",
+  "keywords": [
+    "mcp",
+    "certidaoapostilada",
+    "brazilian-certificate-apostille"
+  ]
+}
